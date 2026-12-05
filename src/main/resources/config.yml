@@ -1,0 +1,4 @@
+# Maximum chunks each player can claim
+max-claims: 16
+# Worlds where claiming is not allowed
+disabled-worlds: []

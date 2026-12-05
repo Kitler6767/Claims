@@ -1,0 +1,14 @@
+name: Claims
+version: 1.0.0
+main: me.claims.ClaimsPlugin
+api-version: '1.21'
+commands:
+  claims:
+    description: Land claiming
+    usage: /claims help
+    aliases: [claim]
+permissions:
+  claims.use:
+    default: true
+  claims.admin:
+    default: op
